@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contador Bootstrap</title>
+<!-- 1.Importación de Bootstrap 5 desde CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css&quot; rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+<div class="card shadow-sm text-center" style="width: 18rem">
+<div class="card-body p-4">
+<h5 class="card-title text-muted mb-4">Contador - NOMBRE</h5>
+
+<h2 id="contador" class="display-1 fw-bold mb-4">0</h2>
+
+<div class="d-flex justify-content-center gap-3">
+<!-- 2. Botones -->
+<button onclick="incrementar()" type="button" class="btn btn-primary">+</button>
+<button type="button" class="btn btn-danger">-</button> </div>
+</div>
+</div>
+
+<!-- 3. Script -->
+<script src="myscript.js"></script>
+</body>
+</html>
+
+
